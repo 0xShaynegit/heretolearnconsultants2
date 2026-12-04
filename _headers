@@ -13,3 +13,7 @@
   X-Robots-Tag: noindex
 /README.md
   X-Robots-Tag: noindex
+
+# Development site: keep every page out of search engines
+/*
+  X-Robots-Tag: noindex, nofollow
